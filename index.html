@@ -70,7 +70,7 @@ const CFG={usarNube:true,col:'ordenes',uid:'kH50V25FE4RI4Vr7uMVlmUsE0763',fireba
   measurementId: "G-80VJK2V1FB"}};
 const $=s=>document.querySelector(s),esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=n=>'$'+Math.round(n).toLocaleString('es-CO'),sum=l=>l.reduce((a,o)=>a+o.precio,0),cap=s=>s[0].toUpperCase()+s.slice(1);
-const CATS=[['Vasos','🥤'],['Gorras','🧢'],['Camisas','👕']],EM=Object.fromEntries(CATS),STEPS=['Nuevo','En proceso','Terminado','Entregado'];
+const CATS=[['Vasos','🥤'],['Gorras','🧢'],['Camisas','👕'],['Ramo','💐'],['Peluches','🧸'],['Maquillaje','💄']],EM=Object.fromEntries(CATS),STEPS=['Nuevo','En proceso','Terminado','Entregado'];
 const TABS=[['Nuevo','Nuevos'],['En proceso','En proceso'],['Terminado','Terminados'],['Entregado','Entregados']];
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const pd=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)},fd=s=>pd(s).toLocaleDateString('es-CO',{day:'numeric',month:'short'});
